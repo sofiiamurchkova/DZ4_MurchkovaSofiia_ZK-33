@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 import time
 from sqlalchemy.exc import OperationalError
 
-# Параметри підключення
+# Параметри підк
 DB_URL = "mysql+mysqlconnector://user:password@localhost:3306/my_database"
 MAX_RETRIES = 10
 RETRY_DELAY = 10
